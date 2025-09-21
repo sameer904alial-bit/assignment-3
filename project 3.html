@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nigga Restaurant</title>
+  <style> 
+    section {
+      padding: 20px;
+    }
+    .food-item {
+      background: white;
+      margin: 10px 0;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0px 2px 4px rgba(0,0,0,0.1);
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #333;
+      color: white;
+      margin-top: 20px;
+    }
+    button {
+      margin: 5px;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to Nigga Restaurant</h1>
+    <p>Taste the difference Taste the nigga</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+
+    <a href="#menu">Menu</a>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home">
+    <h2>Home</h2>
+    <p>Welcome to our restaurant. We serve fresh and delicious meals every day. Explore our menu for more details!</p>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu">
+    <h2>Our Menu</h2>
+
+    <div class="food-item">
+      <h3>Chicken Biryani</h3>
+      <p>Spicy and flavorful rice dish with tender chicken pieces. Price: Rs. 350</p>
+    </div>
+
+    <div class="food-item">
+      <h3>Beef Burger</h3>
+      <p>Juicy beef patty served with cheese, lettuce, and special sauce. Price: Rs. 400</p>
+    </div>
+
+    <div class="food-item">
+      <h3>Pizza Margherita</h3>
+      <p>Classic pizza with mozzarella cheese, tomato sauce, and fresh basil. Price: Rs. 600</p>
+    </div>
+
+    <div class="food-item">
+      <h3>Cold Coffee</h3>
+      <p>Refreshing cold coffee topped with ice cream. Price: Rs. 250</p>
+    </div>
+
+    <button onclick="history.back()">⬅ Back</button>
+    <button onclick="history.forward()">Forward ➡</button>
+  </section>
+
+  <footer>
+    <p>Follow us on Instagram: <a href="https://instagram.com/niggaresturant" target="_blank">@niggaresturant</a></p>
+  </footer>
+</html>
